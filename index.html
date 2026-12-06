@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VANTA DISTRICT — a fictional streetwear store concept by LeoCoreX.">
+  <meta name="theme-color" content="#101010">
+  <title>VANTA DISTRICT — Move Different</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="demo-bar">PORTFOLIO DEMO · FICTIONAL BRAND · NOT ACCEPTING REAL PAYMENTS</div>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Vanta District home">VANTA<span>®</span></a>
+    <nav class="desktop-nav">
+      <a href="#shop">Shop</a><a href="#story">Our world</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search products">⌕</button>
+      <button class="bag-btn" id="bagOpen">BAG <span id="bagCount">0</span></button>
+      <button class="menu-btn" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-image"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">DROP 001 / THE EVERYDAY UNIFORM</p>
+        <h1>MOVE<br><em>DIFFERENT.</em></h1>
+        <p class="hero-sub">Built for the ones writing their own rules. Discover the first VANTA collection.</p>
+        <a class="pill-btn light" href="#shop">Explore the drop <span>↗</span></a>
+      </div>
+      <div class="hero-index">MONROVIA · WORLDWIDE MINDSET <span>01—04</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Brand message"><div>LESS NOISE. MORE PRESENCE. &nbsp; ✳ &nbsp; LESS NOISE. MORE PRESENCE. &nbsp; ✳ &nbsp; LESS NOISE. MORE PRESENCE. &nbsp; ✳ &nbsp;</div></section>
+
+    <section class="shop-section section-pad" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow dark">THE FIRST EDITION</p><h2>Pieces with <em>presence.</em></h2></div>
+        <p class="muted">Everyday essentials. Uncomplicated silhouettes.<br>Made to stand out without shouting.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter products">
+        <button class="filter active" data-filter="all">All pieces</button>
+        <button class="filter" data-filter="tops">Tops</button>
+        <button class="filter" data-filter="bottoms">Bottoms</button>
+        <button class="filter" data-filter="accessories">Accessories</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="campaign" id="story">
+      <div class="campaign-photo"></div>
+      <div class="campaign-copy">
+        <p class="eyebrow">A DIFFERENT POINT OF VIEW</p>
+        <h2>Not made to<br>fit in. Made to<br><em>move forward.</em></h2>
+        <p>VANTA DISTRICT is a fictional fashion concept built around self-expression, everyday confidence, and the energy of a new generation.</p>
+        <a href="#contact" class="text-link">Get in touch <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="feature-strip section-pad">
+      <div><span class="feature-number">01</span><h3>Curated essentials</h3><p>Considered pieces for everyday rotation.</p></div>
+      <div><span class="feature-number">02</span><h3>Distinct by design</h3><p>Clean details. Strong point of view.</p></div>
+      <div><span class="feature-number">03</span><h3>Community first</h3><p>Connect with the people behind the concept.</p></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <p class="eyebrow">CONNECT WITH VANTA</p>
+        <h2>Start a<br><em>conversation.</em></h2>
+        <p class="contact-note">This is a portfolio demonstration. Product orders are simulated; contact links are live.</p>
+        <div class="contact-links">
+          <a href="https://wa.me/231887319200?text=Hello%20VANTA%20DISTRICT%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener">WhatsApp ↗</a>
+          <a href="mailto:princeleoborteh421@gmail.com?subject=VANTA%20DISTRICT%20Enquiry">Email ↗</a>
+          <a href="https://www.instagram.com/only_leo_11/" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://www.facebook.com/search/top?q=Prince-Leo%20Borteh" target="_blank" rel="noopener">Facebook ↗</a>
+        </div>
+      </div>
+      <div class="contact-mark">V.</div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo footer-logo" href="#home">VANTA<span>®</span></a>
+    <p>© 2026 VANTA DISTRICT — CONCEPT STORE</p>
+    <p>DESIGNED BY <strong>LEOCOREX</strong></p>
+  </footer>
+
+  <div class="search-panel" id="searchPanel" aria-hidden="true">
+    <button class="close-btn" id="searchClose" aria-label="Close search">×</button>
+    <label for="searchInput">Find your piece</label>
+    <input id="searchInput" type="search" placeholder="Search tees, cargos, caps...">
+    <div id="searchResults" class="search-results"></div>
+  </div>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag">
+    <div class="drawer-head"><h2>Your bag <span id="drawerCount">(0)</span></h2><button class="close-btn" id="bagClose" aria-label="Close bag">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-bag">Your bag is waiting for something good.</p></div>
+    <div class="cart-bottom">
+      <div class="subtotal"><span>Subtotal</span><strong id="subtotal">$0</strong></div>
+      <p class="demo-disclaimer">Demo checkout only. No payment will be collected.</p>
+      <button class="checkout-btn" id="checkoutBtn">Continue to demo checkout ↗</button>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="productModal">
+    <div class="product-modal">
+      <button class="close-btn modal-close" id="modalClose" aria-label="Close product details">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
